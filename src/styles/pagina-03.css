@@ -1,0 +1,79 @@
+.container-header {
+    background-color:rgb(72, 184, 146);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(189, 210, 206);
+    font-size: 20px;
+    height: 10vh;
+    width: 100vw;
+ 
+
+}
+
+.container-header_menu{
+    font-size: 20px;
+    margin: 15px;
+
+
+}
+
+.container-header_menu a {
+    color: rgb(134, 218, 205);
+    text-decoration: none;
+    height: 50px;
+    width: 110px;
+    background-color: rgb(113, 179, 162);;
+    display: inline-block;
+    text-align: center;
+}
+
+.container-header_menu a span{
+    display: inline-block;
+    margin: 16px auto;
+
+}
+
+/*estilos para o container principal*/
+.main-container{
+    padding: 20px;
+    background-color:rgb(104, 210, 175);
+    width:100%;
+    height: 80vh;
+
+}
+
+.container-footer{
+    width:100%;
+    height: 10vh;
+    background-color:rgb(65, 180, 141);
+    display: flex;
+}
+
+.container-footer span{
+    font-size: 20px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec-left{
+    width:20%;
+    height:100%;
+    background-color: rgb(21, 112, 77);
+
+}
+.sec-center{
+    width:60%;
+    height: 100%;
+    background-color: rgb(42, 141, 91);
+    font-size: 20px;
+}
+.sec-rigth{
+    width: 20%;
+    height: 100%;
+    background-color: rgb(21, 112, 77);
+    font-size: 20px;
+
+}
